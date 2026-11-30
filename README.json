@@ -232,7 +232,7 @@
                 "open_issues": 341,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8423,
+                "stars": 8428,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -286,7 +286,7 @@
                 "open_issues": 0,
                 "owner": "physical-superintelligence-lab",
                 "repo": "Psi0",
-                "stars": 2900,
+                "stars": 2901,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -349,7 +349,7 @@
                 "open_issues": 41,
                 "owner": "Robbyant",
                 "repo": "lingbot-vla",
-                "stars": 1900,
+                "stars": 1902,
                 "topics": [
                   "embodied-ai",
                   "vla"
@@ -436,7 +436,7 @@
                 "open_issues": 13,
                 "owner": "QwenLM",
                 "repo": "Qwen-VLA",
-                "stars": 784,
+                "stars": 785,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -728,11 +728,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:59:30Z",
-                "open_issues": 1067,
+                "last_commit": "2026-11-30T03:34:07Z",
+                "open_issues": 1076,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29140,
+                "stars": 29160,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -750,10 +750,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-24T16:27:13Z",
-                "open_issues": 382,
+                "open_issues": 385,
                 "owner": "Physical-Intelligence",
                 "repo": "openpi",
-                "stars": 14792,
+                "stars": 14797,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -774,7 +774,7 @@
                 "open_issues": 341,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8423,
+                "stars": 8428,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -792,10 +792,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T03:00:14Z",
-                "open_issues": 395,
+                "open_issues": 398,
                 "owner": "RLinf",
                 "repo": "RLinf",
-                "stars": 5738,
+                "stars": 5745,
                 "topics": [
                   "agentic-ai",
                   "embodied-ai",
@@ -820,10 +820,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T03:00:14Z",
-                "open_issues": 395,
+                "open_issues": 398,
                 "owner": "RLinf",
                 "repo": "RLinf",
-                "stars": 5738,
+                "stars": 5745,
                 "topics": [
                   "agentic-ai",
                   "embodied-ai",
@@ -851,7 +851,7 @@
                 "open_issues": 99,
                 "owner": "facebookresearch",
                 "repo": "vjepa2",
-                "stars": 4932,
+                "stars": 4936,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -872,7 +872,7 @@
                 "open_issues": 63,
                 "owner": "starVLA",
                 "repo": "starVLA",
-                "stars": 3989,
+                "stars": 3992,
                 "topics": [
                   "robotic-foundation-model",
                   "robotics",
@@ -969,7 +969,7 @@
                 "open_issues": 55,
                 "owner": "X-Square-Robot",
                 "repo": "wall-x",
-                "stars": 1359,
+                "stars": 1361,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -1086,7 +1086,7 @@
                 "open_issues": 36,
                 "owner": "2toinf",
                 "repo": "X-VLA",
-                "stars": 763,
+                "stars": 764,
                 "topics": [
                   "cloth-folding",
                   "florence-2",
@@ -1116,7 +1116,7 @@
                 "open_issues": 36,
                 "owner": "2toinf",
                 "repo": "X-VLA",
-                "stars": 763,
+                "stars": 764,
                 "topics": [
                   "cloth-folding",
                   "florence-2",
@@ -1259,7 +1259,7 @@
                 "open_issues": 12,
                 "owner": "OpenHelix-Team",
                 "repo": "Spatial-Forcing",
-                "stars": 469,
+                "stars": 470,
                 "topics": [
                   "embodied-ai",
                   "robot-learning"
@@ -1304,7 +1304,7 @@
                 "open_issues": 9,
                 "owner": "Sage-PhysicalAI",
                 "repo": "InternVLA-M1",
-                "stars": 438,
+                "stars": 439,
                 "topics": [
                   "robotics",
                   "vision-language-action-model",
@@ -1350,7 +1350,7 @@
                 "open_issues": 7,
                 "owner": "baaivision",
                 "repo": "UniVLA",
-                "stars": 324,
+                "stars": 325,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -1939,7 +1939,7 @@
                 "open_issues": 20,
                 "owner": "Sage-PhysicalAI",
                 "repo": "InternNav",
-                "stars": 1196,
+                "stars": 1198,
                 "topics": [
                   "mllms",
                   "navigation",
@@ -1997,7 +1997,7 @@
                 "open_issues": 22,
                 "owner": "NHirose",
                 "repo": "OmniVLA",
-                "stars": 373,
+                "stars": 374,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:59.568Z"
@@ -2842,11 +2842,11 @@
             "id": 960200422,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T23:28:24Z",
-            "open_issues": 69,
+            "last_commit": "2026-11-30T03:28:56Z",
+            "open_issues": 70,
             "owner": "RoboVerseOrg",
             "repo": "RoboVerse",
-            "stars": 1884,
+            "stars": 1885,
             "topics": [
               "imitation-learning",
               "reinforcement-learning",
@@ -2872,7 +2872,7 @@
             "open_issues": 40,
             "owner": "robfiras",
             "repo": "loco-mujoco",
-            "stars": 1504,
+            "stars": 1505,
             "topics": []
           },
           "first_seen": "2026-08-28T07:05:59.568Z"
@@ -2937,11 +2937,11 @@
             "id": 567038244,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:12:22Z",
-            "open_issues": 421,
+            "last_commit": "2026-11-29T16:06:37Z",
+            "open_issues": 430,
             "owner": "isaac-sim",
             "repo": "IsaacLab",
-            "stars": 8745,
+            "stars": 8754,
             "topics": [
               "isaac-sim",
               "omniverse-kit-extension",
@@ -3070,7 +3070,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-25T02:12:24Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "leofan90",
             "repo": "Awesome-World-Models",
             "stars": 2067,
@@ -3103,7 +3103,7 @@
             "open_issues": 119,
             "owner": "OpenMOSS",
             "repo": "Awesome-WAM",
-            "stars": 1542,
+            "stars": 1545,
             "topics": [
               "awesome-list",
               "embodied-ai",
@@ -3154,7 +3154,7 @@
             "open_issues": 1,
             "owner": "zjwzcx",
             "repo": "Awesome-Astra-Embodied-AI",
-            "stars": 1253,
+            "stars": 1254,
             "topics": []
           },
           "first_seen": "2026-09-16T01:44:26.591Z"
@@ -3411,7 +3411,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:58:04.228Z",
+    "last_updated": "2026-11-30T04:31:29.831Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of state-of-the-art research in embodied AI, focusing on vision-language-action (VLA) models, vision-language navigation (VLN), and related multimodal learning approaches. ",
